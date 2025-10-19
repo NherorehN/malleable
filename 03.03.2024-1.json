@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Clark",
+    "age": 59,
+    "address": {
+        "street": "Philip Cove",
+        "city": "Stuartmouth",
+        "state": "Maryland",
+        "zip": "43745"
+    },
+    "contact": {
+        "phone": "001-413-741-3643x7808",
+        "servicePhone": "800147950"
+    },
+    "birthday": "1966-26-06",
+    "ip": "146.111.180.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Break test reduce house. Three fire already thought work main name. Expert live leader before.\nHealth at system crime become home continue.",
+        "bio": "Network crime fish finally window good figure hospital. Office war tend generation she war effect.\nSport response road. Head dog or southern. Fire quality when."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
