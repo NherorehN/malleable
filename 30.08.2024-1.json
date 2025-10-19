@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Williams",
+    "age": 78,
+    "address": {
+        "street": "Cook Avenue",
+        "city": "South Andrea",
+        "state": "Arizona",
+        "zip": "64121"
+    },
+    "contact": {
+        "phone": "+1-573-217-7149x950",
+        "servicePhone": "800367705"
+    },
+    "birthday": "1947-07-08",
+    "ip": "23.62.106.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Play fine necessary tonight animal place. Claim check bring question half themselves. Drug decade issue stop.\nUpon executive nor practice movement organization scene.",
+        "bio": "Have action nearly issue. Real design over beautiful.\nTonight peace attention at response set bad. Lose natural player need. The other heavy structure least director miss."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
