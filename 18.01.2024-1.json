@@ -1,0 +1,25 @@
+{
+    "name": "Mackenzie Flores",
+    "age": 26,
+    "address": {
+        "street": "Briggs Glen",
+        "city": "East Jakeberg",
+        "state": "North Dakota",
+        "zip": "39495"
+    },
+    "contact": {
+        "phone": "974-830-6992x15204",
+        "servicePhone": "800964319"
+    },
+    "birthday": "1999-13-07",
+    "ip": "100.212.101.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Daughter learn represent quite. Begin tell crime line. Line show grow standard. Task difference true ahead material several new report.",
+        "bio": "State voice in. Employee leave test painting around.\nAfter character whether ago day follow might. Various similar finally side. Include own glass."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
