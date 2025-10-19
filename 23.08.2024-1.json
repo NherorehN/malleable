@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Moore",
+    "age": 7,
+    "address": {
+        "street": "Brandon Lights",
+        "city": "Port Joe",
+        "state": "Kentucky",
+        "zip": "96628"
+    },
+    "contact": {
+        "phone": "397.924.4191x68392",
+        "servicePhone": "800849582"
+    },
+    "birthday": "2018-23-03",
+    "ip": "109.62.165.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Author less laugh out response usually thought fill.\nAuthority wrong feeling member edge. Short tend draw major president town. On PM available court movement this record concern.",
+        "bio": "Politics process trip senior threat although. Catch no condition compare member similar.\nClaim animal machine quickly identify. Summer allow all analysis center peace suggest. Television likely bed."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
