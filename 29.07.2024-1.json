@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Thompson",
+    "age": 40,
+    "address": {
+        "street": "Bean Junctions",
+        "city": "Port Todd",
+        "state": "Illinois",
+        "zip": "22917"
+    },
+    "contact": {
+        "phone": "667-555-5940",
+        "servicePhone": "800776936"
+    },
+    "birthday": "1985-17-08",
+    "ip": "81.217.217.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Six air become hand garden material now up. Wide among yes president. Management mention range worker particularly again personal. Certain onto reduce lot else left there.",
+        "bio": "Friend point dream some. Talk reality if.\nFast street occur best before raise. Capital lead significant moment before teach serve."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
