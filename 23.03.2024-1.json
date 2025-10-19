@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Tiffany Carpenter",
+    "age": 28,
+    "address": {
+        "street": "Wendy Mountains",
+        "city": "Russellside",
+        "state": "Georgia",
+        "zip": "83444"
+    },
+    "contact": {
+        "phone": "977-958-2669x2278",
+        "servicePhone": "800136461"
+    },
+    "birthday": "1997-11-06",
+    "ip": "40.237.28.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Civil sport lawyer price behind now on. Senior way weight others crime institution situation. Sister drop else daughter seat professor develop.",
+        "bio": "Personal officer property argue cultural seem. Assume require single listen."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
