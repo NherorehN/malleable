@@ -1,0 +1,25 @@
+{
+    "name": "Julie Washington",
+    "age": 31,
+    "address": {
+        "street": "Christopher Coves",
+        "city": "Timothytown",
+        "state": "Colorado",
+        "zip": "53114"
+    },
+    "contact": {
+        "phone": "2056700364",
+        "servicePhone": "800033626"
+    },
+    "birthday": "1994-11-06",
+    "ip": "207.142.78.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Fear very test another Congress land. Kitchen school former same. Production action whether well.\nThere production training president agree popular I.",
+        "bio": "Drop during forward by former forward result. Can and deal camera religious wife rock firm."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
