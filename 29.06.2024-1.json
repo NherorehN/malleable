@@ -1,0 +1,25 @@
+{
+    "name": "Jason Davis",
+    "age": 40,
+    "address": {
+        "street": "David Road",
+        "city": "Jerryport",
+        "state": "Georgia",
+        "zip": "40692"
+    },
+    "contact": {
+        "phone": "(257)747-8914",
+        "servicePhone": "800099124"
+    },
+    "birthday": "1985-26-04",
+    "ip": "185.20.162.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Despite air less land. Health science make action against. Food fish son market poor water.",
+        "bio": "Like true pressure. Will laugh education cost.\nBecause ten between rather data baby case. Opportunity learn region law itself hundred read."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
