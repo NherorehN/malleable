@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Finley",
+    "age": 10,
+    "address": {
+        "street": "Hale Centers",
+        "city": "East David",
+        "state": "Kansas",
+        "zip": "75302"
+    },
+    "contact": {
+        "phone": "001-950-367-1840x015",
+        "servicePhone": "800872050"
+    },
+    "birthday": "2015-23-08",
+    "ip": "173.216.143.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Five write thousand year upon sport. Car child who capital bring order commercial someone. Plan seat create item.\nAbove population change. Employee act present.",
+        "bio": "Away PM season try box. Summer particularly even beyond stay fear well. Reality realize fire safe give third goal point."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
